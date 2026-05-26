@@ -1,0 +1,48 @@
+html_code = """
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Premium</title>
+    <!-- Library Animasi AOS -->
+    <link rel="stylesheet" href="https://unpkg.com" />
+    <style>
+        body { font-family: 'Georgia', serif; text-align: center; background: #fcf8f2; color: #4a4a4a; margin: 0; padding: 0; }
+        .hero { height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: center; }
+        .nama-pengantin { font-size: 3rem; color: #b89454; margin: 20px 0; }
+        .foto-background { width: 300px; height: 400px; object-fit: cover; border-radius: 15px; box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        .konten { padding: 80px 20px; }
+    </style>
+</head>
+<body>
+
+    <!-- Bagian 1: Pembuka dengan Animasi Fade-Up -->
+    <div class="hero" data-aos="fade-up" data-aos-duration="1500">
+        <h3>The Wedding of</h3>
+        <h1 class="nama-pengantin">Romeo & Juliet</h1>
+        <!-- Contoh memanggil gambar dari Google Drive -->
+        <img class="foto-background" src="https://drive.google.com/file/d/1CYmo5S-NFVEtb-uxWfJaQOZhvwe1We0V/view?usp=sharing" alt="Foto Pengantin">
+    </div>
+
+    <!-- Bagian 2: Detail Acara dengan Animasi Fade-Right -->
+    <div class="konten" data-aos="fade-right" data-aos-duration="1200">
+        <h2>Acara Pernikahan</h2>
+        <p>Sabtu, 12 Desember 2026</p>
+        <p>Gedung Serbaguna Indah, Jakarta</p>
+    </div>
+
+    <!-- Script untuk Mengaktifkan Animasi -->
+    <script src="https://unpkg.com"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
+"""
+
+# Menyimpan kode di atas menjadi file HTML di dalam Colab
+with open("undangan.html", "w", encoding="utf-8") as f:
+    f.write(html_code)
+
+print("File undangan.html berhasil dibuat! Silakan unduh dari folder kiri Colab.")
